@@ -2,25 +2,23 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/teiride-lockup-white.svg">
-  <img src="assets/teiride-lockup.svg" alt="Teiride" width="360">
+  <img src="assets/teiride-lockup.svg" alt="Teiride" width="380">
 </picture>
 
 <h3>The companion app for every two-wheeler rider.</h3>
 
-<p>Ride, navigate, look after your bike, stay safe and ride together. One app for any make and any model.</p>
+<p>Ride, navigate, care for your bike, stay safe and ride together —<br>one app for any make, any model, any road.</p>
 
 <p>
-  <img alt="iOS" src="https://img.shields.io/badge/iOS-111111?style=flat-square&logo=apple&logoColor=white">
-  <img alt="Android" src="https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white">
+  <img alt="iPhone" src="https://img.shields.io/badge/iPhone-111111?style=flat-square&logo=apple&logoColor=white">
   <img alt="Apple Watch" src="https://img.shields.io/badge/Apple%20Watch-111111?style=flat-square&logo=apple&logoColor=white">
+  <img alt="Android" src="https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white">
   <img alt="Wear OS" src="https://img.shields.io/badge/Wear%20OS-111111?style=flat-square&logo=wearos&logoColor=white">
 </p>
 
-<p><sub>English · नेपाली · हिन्दी</sub></p>
-
 <a href="https://teiride.com"><b>teiride.com</b></a>
-&nbsp;·&nbsp;
-<a href="mailto:info@teiride.com">info@teiride.com</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:info@teiride.com">Contact</a>
 
 </div>
 
@@ -28,23 +26,48 @@
 
 ## What we build
 
-- **Ride** — record every ride with live speed, route and stats; turn rides into films and stories.
-- **Navigate** — turn-by-turn directions made for two wheelers, with offline maps and helmet audio.
-- **Garage** — each bike's papers, service, fuel and costs in one place, with reminders before they're due.
-- **Safety** — crash alerts, SOS, trip sharing and a way back when the road runs out.
+- **Ride** — every ride recorded with live speed, route and stats, then turned into films and stories worth sharing.
+- **Navigate** — turn-by-turn directions made for two wheelers, with offline maps and voice guidance in your helmet.
+- **Garage** — each bike's papers, service, fuel and costs in one place, with reminders before anything is due.
+- **Safety** — crash alerts, SOS, live trip sharing and a guided way back when the road runs out.
 - **Together** — riding circles, clubs, events and group rides with the people you ride with.
-- **Shop** — gear, parts, rentals and mechanics, chosen for the bike you ride.
+- **Shop** — gear, parts, rentals and mechanics, matched to the bike you ride.
 
-## How we work
+## Why Teiride
 
-- **Native on every platform:** SwiftUI on iPhone and Apple Watch, Jetpack Compose on Android and Wear OS.
-  Each feature matches on every platform, in light and dark.
-- **Works for any rider:** any make, any model. A phone is enough; a connected dashboard adds more.
-- **Private by default:** your rides and bike data stay on your phone until you choose to share them.
-- **Built to last:** every change starts from an issue and is reviewed before it ships.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**For every rider**<br>
+Any make and any model. A phone is all you need; a connected dashboard adds more.
+
+</td>
+<td width="50%" valign="top">
+
+**Private by design**<br>
+Your rides and your bike's data stay yours. You choose what to share, and with whom.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Made for real roads**<br>
+Works offline in the hills, speaks English, नेपाली and हिन्दी, and knows local roads, fuel and weather.
+
+</td>
+<td width="50%" valign="top">
+
+**Safety first**<br>
+Help reaches the people who matter, even when you can't reach your phone.
+
+</td>
+</tr>
+</table>
 
 <br>
 
 <div align="center">
-<sub>Teiride is a <a href="https://github.com/teispace">Teispace</a> product.</sub>
+<sub>© Teiride · a <a href="https://github.com/teispace">Teispace</a> product · <a href="https://teiride.com">teiride.com</a></sub>
 </div>
