@@ -28,14 +28,12 @@
 
 ## What we build
 
-| | |
-|---|---|
-| **Ride** | Record every ride with live speed, route and stats; turn rides into films and stories. |
-| **Navigate** | Turn-by-turn directions made for two wheelers, with offline maps and helmet audio. |
-| **Garage** | Each bike's papers, service, fuel and costs in one place, with reminders before they're due. |
-| **Safety** | Crash alerts, SOS, trip sharing and a way back when the road runs out. |
-| **Together** | Riding circles, clubs, events and group rides with the people you ride with. |
-| **Shop** | Gear, parts, rentals and mechanics, chosen for the bike you ride. |
+- **Ride** — record every ride with live speed, route and stats; turn rides into films and stories.
+- **Navigate** — turn-by-turn directions made for two wheelers, with offline maps and helmet audio.
+- **Garage** — each bike's papers, service, fuel and costs in one place, with reminders before they're due.
+- **Safety** — crash alerts, SOS, trip sharing and a way back when the road runs out.
+- **Together** — riding circles, clubs, events and group rides with the people you ride with.
+- **Shop** — gear, parts, rentals and mechanics, chosen for the bike you ride.
 
 ## How we work
 
