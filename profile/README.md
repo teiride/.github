@@ -14,8 +14,9 @@
   <img alt="Android" src="https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white">
   <img alt="Apple Watch" src="https://img.shields.io/badge/Apple%20Watch-111111?style=flat-square&logo=apple&logoColor=white">
   <img alt="Wear OS" src="https://img.shields.io/badge/Wear%20OS-111111?style=flat-square&logo=wearos&logoColor=white">
-  <img alt="English, नेपाली, हिन्दी" src="https://img.shields.io/badge/English%20·%20नेपाली%20·%20हिन्दी-FA6602?style=flat-square">
 </p>
+
+<p><sub>English · नेपाली · हिन्दी</sub></p>
 
 <a href="https://teiride.com"><b>teiride.com</b></a>
 &nbsp;·&nbsp;
