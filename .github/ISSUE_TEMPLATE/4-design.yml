@@ -1,0 +1,22 @@
+# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+name: Design
+description: A screen, flow or component to design before it is built
+labels: ["type:design", "area:design-system"]
+projects: ["teiride/1"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is designed
+      description: The screen, flow or component, and the references to start from.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] Follows docs/05-design/signature-look.md; reviewed by the maintainer
+        - [ ] iOS and Android identical; light and dark; en, ne and hi; large text
+    validations:
+      required: true

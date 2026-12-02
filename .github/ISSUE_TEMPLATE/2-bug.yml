@@ -1,0 +1,50 @@
+# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+name: Bug
+description: Something works wrongly, or not at all
+labels: ["type:bug", "needs:triage"]
+projects: ["teiride/1"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1. 
+    validations:
+      required: true
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Where
+      multiple: true
+      options: [iPhone, Apple Watch, Android phone, Wear OS, Widgets, Web, Backend]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and build
+      description: "From Settings → About, e.g. 2.0.0 (129); the OS version too."
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Wrong data shown (ride, vehicle, price, time)
+        - Crash or data loss
+        - Feature unusable
+        - Looks or reads wrong
+        - Minor
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, logs, crash reports

@@ -1,0 +1,20 @@
+# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+name: Research
+description: A question to answer before building (P11)
+labels: ["type:research"]
+projects: ["teiride/1"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What we need to know, and what it decides.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      value: |
+        - [ ] A research note in the hub's docs/02-research/notes/
+        - [ ] The plan or decision log updated with the recommendation

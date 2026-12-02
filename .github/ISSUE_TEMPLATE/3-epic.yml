@@ -1,0 +1,26 @@
+# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+name: Epic
+description: A workstream of a phase, split into sub-issues
+labels: ["type:epic"]
+projects: ["teiride/1"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What people get when every sub-issue is done; the phase and workstream (e.g. M1 W5).
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Plan
+      description: The phase plan's section it follows, and the decisions it rests on.
+  - type: textarea
+    id: exit
+    attributes:
+      label: Exit criteria
+      value: |
+        - [ ] 
+    validations:
+      required: true

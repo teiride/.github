@@ -1,0 +1,32 @@
+# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+name: Feature or task
+description: Something people can do, or a piece of work toward it
+labels: ["type:feature"]
+projects: ["teiride/1"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What a person can do when this is done, or what the work achieves.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Screens, rules, API methods and platforms it touches. Feature IDs and decisions (D-NNN) where they exist.
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checkable acceptance criteria. The definition of done always applies too.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: input
+    id: depends
+    attributes:
+      label: Depends on
+      description: Issues this waits for, as owner/repo#n.

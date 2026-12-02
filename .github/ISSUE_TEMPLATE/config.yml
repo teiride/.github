@@ -1,0 +1,8 @@
+# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+# Every issue starts from a form, so it lands on the board typed (the board rules). Scripted issues use
+# the hub's scripts/issue.py, which sets the board's fields too.
+blank_issues_enabled: false
+contact_links:
+  - name: How work is tracked
+    url: https://github.com/teiride/teiride/blob/main/docs/06-engineering/project-management.md
+    about: Issues, branches, pull requests and the board, and what each field means.
