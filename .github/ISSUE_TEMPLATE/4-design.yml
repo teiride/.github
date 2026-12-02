@@ -1,4 +1,4 @@
-# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+# Organisation default form; repositories may keep their own.
 name: Design
 description: A screen, flow or component to design before it is built
 labels: ["type:design", "area:design-system"]

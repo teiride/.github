@@ -1,4 +1,4 @@
-# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+# Organisation default form; repositories may keep their own.
 name: Chore, docs or refactor
 description: Build, CI, dependencies, docs or a refactor with no change people see
 labels: ["type:chore"]

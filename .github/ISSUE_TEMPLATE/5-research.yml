@@ -1,4 +1,4 @@
-# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+# Organisation default form; repositories may keep their own.
 name: Research
 description: A question to answer before building (P11)
 labels: ["type:research"]

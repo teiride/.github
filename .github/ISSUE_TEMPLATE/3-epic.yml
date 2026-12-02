@@ -1,4 +1,4 @@
-# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+# Organisation default form; repositories may keep their own.
 name: Epic
 description: A workstream of a phase, split into sub-issues
 labels: ["type:epic"]

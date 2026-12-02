@@ -1,4 +1,4 @@
-# Shared by every Teiride repository; kept in the hub (teiride/teiride).
+# Organisation default form; repositories may keep their own.
 name: Feature or task
 description: Something people can do, or a piece of work toward it
 labels: ["type:feature"]
